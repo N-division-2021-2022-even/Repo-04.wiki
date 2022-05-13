@@ -12,7 +12,8 @@
 
 ## Electronics Parts
 
- 1) 5V Stepper Motor + ULN Driver Board for Arduino(https://www.amazon.in/28BYJ-48-ULN2003-Stepper-Driver-Arduino/dp/B01CP18J4A)
+ 1) 5V Stepper Motor + ULN Driver Board for Arduino
+    (These motors will will be able to push any treat you put in the machine)
 
  2) Arduino Mega 2650
 
@@ -21,13 +22,15 @@
  4) Double sided PCB board
 
  5) 5v Relay Module
+    (Needed to keep the motors from being over heated)
 
 ## Other Parts
 
  1)  50P 10 Feet Rainbow Color Flat Ribbon Cable for 2.54mm Pitch Connectors 
-   50-wire Flat ribbon cable Wire: 28 AWG stranded Style
+   
 
  2) Solderless Breadboard
+    (Solder boards work well also)
 
  3) Pin Connector 40 Pin 2.54mm Pitch Pin Headers and 10 Wire Rainbow Color Flat Ribbon IDC Wire Cable 
 
