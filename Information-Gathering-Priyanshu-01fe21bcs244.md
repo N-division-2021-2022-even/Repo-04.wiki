@@ -35,5 +35,6 @@ It is automatic vending machine which can dispense food, drinks and smart applia
 
 ![](https://hackster.imgix.net/uploads/attachments/776452/box_complete_6GU8hZEq0R.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
-https://hackster.imgix.net/uploads/attachments/777464/capture_Eo4FpLN4QJ.JPG?auto=compress%2Cformat&w=1280&h=960&fit=max
+
+![](https://hackster.imgix.net/uploads/attachments/777464/capture_Eo4FpLN4QJ.JPG?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
