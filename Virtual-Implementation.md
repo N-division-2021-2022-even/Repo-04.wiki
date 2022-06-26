@@ -17,6 +17,9 @@
 ## MAIN SHAFT
 ![Screenshot (26)](https://user-images.githubusercontent.com/105121124/175826449-5a1147a3-7f83-4b33-81e2-f3e0dd099012.png)
 
+## SUPPORTING SHAFT
+![Screenshot (28)](https://user-images.githubusercontent.com/105121124/175826916-744cc0ab-34d5-4c9c-91b8-292a597afcbd.png)
+
 ## ITEM STORAGE
 ![Screenshot (21)](https://user-images.githubusercontent.com/105121124/175826106-a1637928-b7ea-4b01-b8e2-15e375a870a5.png)
 
