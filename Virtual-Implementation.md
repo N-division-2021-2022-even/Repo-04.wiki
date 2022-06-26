@@ -8,6 +8,18 @@
 ## VENDING DISK
 ![Screenshot (16)](https://user-images.githubusercontent.com/105121124/175820786-68792661-f560-456f-9724-7e039c5e253c.png)
 
+## OPENING FOR COIN SLOT  
+![Screenshot (24)](https://user-images.githubusercontent.com/105121124/175826057-5bb54703-26d1-4f89-84df-b77bfe8182ca.png)
+
+## COIN STORAGE
+![Screenshot (22)](https://user-images.githubusercontent.com/105121124/175826070-3b3ac5a0-80db-41bc-adcf-d7c0ce54fff5.png)
+
+## MAIN SHAFT
+![Screenshot (26)](https://user-images.githubusercontent.com/105121124/175826449-5a1147a3-7f83-4b33-81e2-f3e0dd099012.png)
+
+## ITEM STORAGE
+![Screenshot (21)](https://user-images.githubusercontent.com/105121124/175826106-a1637928-b7ea-4b01-b8e2-15e375a870a5.png)
+
 ## MECHANISM
 ![Screenshot (19)](https://user-images.githubusercontent.com/105121124/175821157-8d37a70d-92c8-429f-ae49-ff93ed98c6ff.png)
 ![Screenshot (18)](https://user-images.githubusercontent.com/105121124/175821163-7ccde2b9-fe04-4a86-8990-ec6f8a9a5eb2.png)
