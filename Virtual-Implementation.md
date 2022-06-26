@@ -31,6 +31,8 @@
 ![Screenshot (11)](https://user-images.githubusercontent.com/105121124/175821335-bba82de5-ecec-401d-b2af-e3ab497ce379.png)
 ![Screenshot (12)](https://user-images.githubusercontent.com/105121124/175821344-dbcfe059-a256-4c7a-946f-4e9c318d0cd9.png)
 
+# FLOWCHART
+![image](https://user-images.githubusercontent.com/105121124/175826680-64a92bae-6974-455e-a1f8-29afe29d55a8.png)
 
 # CIRCUIT DIAGRAM
 ![image](https://user-images.githubusercontent.com/105121124/175821481-b24234a0-7c16-41be-be9f-68a63035e9f6.png)
