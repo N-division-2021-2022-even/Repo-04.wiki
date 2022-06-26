@@ -22,3 +22,11 @@
 
 # CIRCUIT DIAGRAM
 ![image](https://user-images.githubusercontent.com/105121124/175821481-b24234a0-7c16-41be-be9f-68a63035e9f6.png)
+
+# BILL OF MATERIALS
+![bill1](https://user-images.githubusercontent.com/105121124/175825161-8d6feef1-3b4e-4c9b-8ab9-8415cf98dae9.png)
+![bill2](https://user-images.githubusercontent.com/105121124/175825144-3dd62bbf-5a0e-41bf-8014-1d112ef98262.png)
+![bill3](https://user-images.githubusercontent.com/105121124/175825170-02d0a2ed-820e-45dd-9418-b2d681c25a08.png)
+![bill4](https://user-images.githubusercontent.com/105121124/175825177-307e2090-53d6-46f5-b528-1079187d4e4d.png)
+
+
